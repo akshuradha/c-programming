@@ -258,7 +258,7 @@ loop breaks if f_count >2 or i >n this is base case
 int f_count= 0;
 int fun(int n,int i)
 {
-    if (f_count>2 || i>n)
+    if (f_count>2 || i>n) //i>n becos thats when for loop breaks
     {
         return f_count;
     }

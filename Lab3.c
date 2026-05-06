@@ -139,7 +139,8 @@ int main()
     scanf("%d",&d);
     printf("Enter number of terms: ");
     scanf("%d",&n);
-    for (i=n;i>=1;i--)
+    for (i=n;i>=1;i--)               // for (i = 0;i < n;i++)
+                                     //     a + i * d
     {
         resp = a + (n-i)*d;
         printf("%d ",resp);
@@ -173,6 +174,28 @@ int main()
     }
     return 0;
 }*/
+/*
+Better :
+#include <stdio.h>
+int main()
+{
+    int initial_loan = 250;
+    int monthly_pay = 150;
+    int month = 0;
+    while (1)
+    {
+        initial_loan = initial_loan - monthly_pay;
+        month++;
+        printf("Month: %d Remaining: %d\n",month,initial_loan);
+        if (initial_loan <= 0)
+        {
+            printf("Loan paid\n");
+            break;
+        }
+    }
+    return 0;
+}
+*/
 //For program 7 refer NumCoversions.c
 /*#include <stdio.h>
 int main()
@@ -228,7 +251,7 @@ double power(double n1, int m1)
     }
     return ans;
 }
-
+//refer demo.c for sin and cos series ignore below code
 int main()
 {
     double deg, rad;
